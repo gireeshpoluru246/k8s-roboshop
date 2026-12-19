@@ -29,7 +29,7 @@ spec:
     spec:
       containers:
         - name: catalogue
-          image: gireesh137/catalogue:2.0.0
+          image: gireesh137/catalouge:2.0.0
           ports:
             - name: liveness-port
               containerPort: 8080
